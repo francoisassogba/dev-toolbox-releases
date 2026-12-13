@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824" width="824" height="824">
+  <title>Dev Toolbox</title>
+  <!-- Version vectorielle simplifiée de l'icône (scripts/make-icon.swift), pour l'en-tête du site. -->
+  <defs>
+    <linearGradient id="tile" gradientUnits="userSpaceOnUse" x1="260" y1="100" x2="760" y2="924">
+      <stop offset="0" stop-color="#6E7CFF"/>
+      <stop offset="0.45" stop-color="#3B4BDB"/>
+      <stop offset="1" stop-color="#1E2378"/>
+    </linearGradient>
+    <linearGradient id="gloss" gradientUnits="userSpaceOnUse" x1="512" y1="100" x2="512" y2="480">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="190" fill="url(#tile)"/>
+  <rect x="100" y="100" width="824" height="824" rx="190" fill="url(#gloss)"/>
+  <path d="M280 564v106a190 62 0 0 0 380 0V564z" fill="#FFFFFF"/>
+  <path d="M280 432v106a190 62 0 0 0 380 0V432z" fill="#D9DDFF"/>
+  <path d="M280 300v106a190 62 0 0 0 380 0V300z" fill="#FFFFFF"/>
+  <ellipse cx="470" cy="300" rx="190" ry="62" fill="#F4F5FF"/>
+  <ellipse cx="470" cy="300" rx="118" ry="38" fill="#C9CEFF"/>
+  <rect x="560" y="560" width="300" height="230" rx="56" fill="#12153F" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="4"/>
+  <path d="M625 625l65 50-65 50M728 727h72" fill="none" stroke="#5EF0BE" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
